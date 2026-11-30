@@ -1,0 +1,6 @@
+{
+  "name": "FreeFlow Browser",
+  "description": "Fast, private Android browser by Team Millizai with DNS filtering, custom ad-blocking, automatic DoH switching, multi-threaded downloads, and real-time privacy dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
